@@ -64,6 +64,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Dynamic Programming
@@ -125,6 +126,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
+| [0020-valid-parentheses](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Simulation
 |  |
@@ -135,4 +137,8 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
