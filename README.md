@@ -13,6 +13,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Recursion
@@ -87,6 +88,7 @@
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/huyvi864-BE/LeetCode-Solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
